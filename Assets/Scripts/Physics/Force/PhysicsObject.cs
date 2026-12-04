@@ -11,6 +11,8 @@ public class PhysicsObject : MonoBehaviour
     public float Mass = 1f;  // In kilograms!!!
     public float GravityValue = 9.81f;  // Default gravity (acceleration downwards)
     public bool Gravity = true;
+    public float Height;
+    public float Volume;
 
 
     [Header("Forces")]
@@ -44,6 +46,7 @@ public class PhysicsObject : MonoBehaviour
     private SpringForce _spring;
 
     public Vector3 GetVelocity() { return Velocity; }
+    public Vector3 GetPosition() { return Position; }
 
 
     private void Awake()

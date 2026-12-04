@@ -653,6 +653,8 @@ GameObject:
   - component: {fileID: 1653676488}
   - component: {fileID: 1653676493}
   - component: {fileID: 1653676494}
+  - component: {fileID: 1653676496}
+  - component: {fileID: 1653676495}
   m_Layer: 0
   m_Name: PhysicsObject
   m_TagString: Untagged
@@ -675,6 +677,8 @@ MonoBehaviour:
   Mass: 80
   GravityValue: 9.81
   Gravity: 1
+  Height: 0
+  Volume: 0
   Forces: []
   Delay: 3
   InverseMass: 0
@@ -757,6 +761,35 @@ MonoBehaviour:
   AnchorPoint: {fileID: 1536363209}
   NormalLength: 1
   SpringConstant: 0
+--- !u!114 &1653676495
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653676487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fa58a12f8b9f524eb81462d606a8d1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FluidDragForce
+  DragCoefficient: 0.8
+  FluidLevel: 0
+--- !u!114 &1653676496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653676487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73d15181a82dfbb43905a6fff3cf32a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BuoyancyForce
+  Density: 1
+  FluidLevel: 0
+  Gravity: 9.81
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
